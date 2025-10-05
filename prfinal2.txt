@@ -1,0 +1,41 @@
+---------------------------------------------------
+Problemática:
+"Se debe convertir medidas de planos de muebles que están en CM, a pulgadas"
+---------------------------------------------------
+
+---------------------------------------------------
+Algoritmo:
+
+1. Solicitar al usuario que ingrese unidad de medida origen a convertir
+2. Solicitar al usuario que ingrese unidad de medida destino
+3. Solicitar longitud a convertir
+4. Procesar conversión
+5. Consultar si desea hacer otra conversión
+---------------------------------------------------
+
+---------------------------------------------------
+Pseudocódigo:
+
+Inicio del programa
+
+Definir variable pulgada = 2.54
+
+//Paso 1: Solicitar al usuario que ingrese unidad de medida origen a convertir
+    Mostrar mensaje: "Por favor, ingresar medida a convertir
+    Leer dato ingresado y asignarlo a la variable medida_origen
+
+//Paso 2: Solicitar al usuario que ingrese unidad de medida destino
+    Mostrar mensaje: "Seleccioná unidad medida destino a convertir"
+    Leer dato ignresado y asignarlo a la variable medida_destino
+
+//Paso 3: Solicitar longitud a convertir
+    Mostrar mensaje: "ingresá longitud a convertir"
+    Leer dato ingresado y asignarlo a la variable longitud
+
+//Paso 4: Procesar conversión
+    Evaluar opciones seleccionadas
+    Asignar a la variable convertido la operación realizada
+
+//Paso 5: Consultar is desea hacer otra conversión
+
+
